@@ -50,6 +50,9 @@
     ['Old, austere and still tannic, the firmest of its decade. Which vintage?', ['2006', '2007', '2003', '2000'], '2006 was powerful and slow to open. The other three were warm, softer years.'],
     ['Old, with raisined fruit, low acid and a drying finish. Which vintage?', ['2003', '2004', '2008', '2001'], 'The 2003 heatwave cooked the fruit. The other three kept their balance.'],
     ['Tapenade and thyme beside truffle and leather, in a clearly old wine. Which wine?', ['Monvigliero', 'Castelletto', 'Cannubi', 'Acclivi'], 'The olive and thyme signature lasts: tasters found it in the 2004, 2006, 2008 and 2009.'],
+    ['Flight two: which clue finds the Burgundy?', ['The softest tannin', 'Stem and herb notes', 'The palest colour', 'The highest acidity'], 'Both the Burgundy and Monvigliero use whole clusters, so stems cannot separate them. Nebbiolo grips far harder than Pinot Noir.'],
+    ['Flight one, 2018: the densest glass, with steely acid and tannin that coats. Which wine?', ['Castelletto', 'Monvigliero', 'Cannubi'], 'Castelletto shares its soil with Serralunga, and it was the most austere of the three.'],
+    ['Flight three, 2011: thyme and tapenade, with a soft finish. Which wine?', ['Monvigliero', 'Cannubi'], 'The 2011 Cannubi was the chewier one, with tannin that builds on the finish.'],
     ['Which parcel sits in sandy marl and faces mostly east?', ['Cannubi', 'Monvigliero', 'Castelletto', 'Neirane'], 'Burlotto farms 0.7 hectares in Cannubi Valletta.']
   ];
   var box = document.getElementById('quiz'), order, i, right;
