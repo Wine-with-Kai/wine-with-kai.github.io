@@ -20,7 +20,7 @@ import pathlib
 import sys
 
 # the line-up page of the next dinner, linked as "Next dinner" in every nav
-NEXT_DINNER = "barolo-altitude.html"
+NEXT_DINNER = "burlotto-blind.html"
 
 REPO = pathlib.Path(__file__).resolve().parent
 SRC = REPO / "src"
